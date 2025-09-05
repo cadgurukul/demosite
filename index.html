@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Company Portal</title>
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <div class="inner">
+      <div class="brand"><span class="dot" aria-hidden="true"></span> Company Portal</div>
+      <div class="actions">
+        <button class="btn-icon" title="Notifications" aria-label="Notifications">🔔</button>
+        <button class="btn-icon" title="Profile" aria-label="Profile">👤</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="layout">
+      <!-- Sidebar -->
+      <nav class="sidebar" aria-label="Primary">
+        <ul class="menu">
+          <li><a href="#" aria-current="page">Dashboard</a></li>
+          <li><a href="#departments">Employees</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#">Reports</a></li>
+          <li><a href="#feedback">Feedback</a></li>
+          <li><a href="#announcements">Announcements</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+
+      <!-- Main content -->
+      <main class="content">
+        <section class="hero" aria-labelledby="hero-title">
+          <div>
+            <h1 id="hero-title">Company Dashboard</h1>
+            <p>Welcome to the internal portal. Track employees, project status, reports, and more — all in one place.</p>
+          </div>
+          <div class="img-wrap" aria-hidden="true">
+            <img src="HeroImage.png" alt="Reports Illustration" />
+          </div>
+        </section>
+
+        <section id="departments" class="section card" aria-labelledby="dept-title">
+          <h2 id="dept-title">Departments</h2>
+          <ul class="pill-list" role="list">
+            <li class="pill">Engineering</li>
+            <li class="pill">Design</li>
+            <li class="pill">Sales</li>
+            <li class="pill">HR</li>
+          </ul>
+        </section>
+
+        <section id="projects" class="section card" aria-labelledby="proj-title">
+          <h2 id="proj-title">Project Status</h2>
+          <div class="table-wrap" role="region" aria-labelledby="proj-title">
+            <table class="table" role="grid">
+              <thead>
+                <tr>
+                  <th rowspan="2" scope="col">Project</th>
+                  <th colspan="2" scope="colgroup">Q1</th>
+                  <th colspan="2" scope="colgroup">Q2</th>
+                  <th colspan="2" scope="colgroup">Q3</th>
+                  <th colspan="2" scope="colgroup">Q4</th>
+                </tr>
+                <tr>
+                  <th scope="col">Budget</th><th scope="col">Status</th>
+                  <th scope="col">Budget</th><th scope="col">Status</th>
+                  <th scope="col">Budget</th><th scope="col">Status</th>
+                  <th scope="col">Budget</th><th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Website Redesign</th>
+                  <td class="mono">$10,000</td><td><span class="badge ok">On Track</span></td>
+                  <td class="mono">$15,000</td><td><span class="badge err">Delayed</span></td>
+                  <td class="mono">$12,000</td><td><span class="badge ok">On Track</span></td>
+                  <td class="mono">$8,000</td><td><span class="badge warn">Pending</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Mobile App</th>
+                  <td class="mono">$20,000</td><td><span class="badge ok">On Track</span></td>
+                  <td class="mono">$25,000</td><td><span class="badge warn">On Hold</span></td>
+                  <td class="mono">$30,000</td><td><span class="badge err">Delayed</span></td>
+                  <td class="mono">$10,000</td><td><span class="badge ok">On Track</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">ERP System</th>
+                  <td class="mono" colspan="2"><span class="badge warn">N/A</span></td>
+                  <td class="mono">$50,000</td><td><span class="badge warn">In Progress</span></td>
+                  <td class="mono" colspan="2">TBD</td>
+                  <td class="mono">$40,000</td><td><span class="badge ok">On Track</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="feedback" class="section card" aria-labelledby="feedback-title">
+          <h2 id="feedback-title">Submit Feedback</h2>
+          <form action="#" method="post" novalidate>
+            <div class="row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your full name" />
+            </div>
+            <div class="row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" />
+            </div>
+            <div class="row">
+              <label for="dept">Department</label>
+              <select id="dept" name="department">
+                <option value="">-- Select --</option>
+                <option>Engineering</option>
+                <option>Design</option>
+                <option>Sales</option>
+                <option>HR</option>
+              </select>
+            </div>
+            <div class="row">
+              <label for="fb">Feedback</label>
+              <textarea id="fb" name="feedback" placeholder="Write your message here..."></textarea>
+            </div>
+            <div class="row">
+              <label class="checkbox"><input type="checkbox" name="urgent" /> Mark as urgent</label>
+            </div>
+            <button class="btn" type="submit">Send feedback</button>
+          </form>
+        </section>
+
+        <!-- Announcements at the very bottom -->
+        <section id="announcements" class="announcements" aria-labelledby="ann-title">
+          <div class="ann-head">
+            <span class="ping" aria-hidden="true"></span>
+            <h2 id="ann-title" class="visually-hidden">Announcements</h2>
+            <h3 style="margin:0;">Latest Announcements</h3>
+          </div>
+          <div class="ann-grid">
+            <article class="ann-card" aria-labelledby="a1-title">
+              <div class="ann-title" id="a1-title">New HR Policies</div>
+              <div class="ann-meta">Effective next week • HR</div>
+              <p>Updated leave structure, revised reimbursement limits, and a simpler onboarding checklist.</p>
+              <a class="ann-cta" href="#">Read more</a>
+            </article>
+            <article class="ann-card" aria-labelledby="a2-title">
+              <div class="ann-title" id="a2-title">Annual Tech Meetup</div>
+              <div class="ann-meta">December 2025 • Engineering</div>
+              <p>Talks, workshops, and demos from product and platform teams. Call for papers opens soon.</p>
+              <a class="ann-cta" href="#">View details</a>
+            </article>
+            <article class="ann-card" aria-labelledby="a3-title">
+              <div class="ann-title" id="a3-title">Holiday Calendar</div>
+              <div class="ann-meta">2026 Preview • Admin</div>
+              <p>Proposed regional holiday list published for review. Share feedback by the end of this month.</p>
+              <a class="ann-cta" href="#">Open calendar</a>
+            </article>
+          </div>
+          <div class="quick-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Holiday Calendar</a></li>
+              <li><a href="#">Payroll</a></li>
+              <li><a href="#">IT Support</a></li>
+              <li><a href="#">Leave Request</a></li>
+            </ul>
+         </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="site">
+      © 2025 Company Portal
+    </footer>
+  </div>
+</body>
+</html>
